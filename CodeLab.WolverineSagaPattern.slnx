@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="CodeLab.WolverineSagaPattern.Api/CodeLab.WolverineSagaPattern.Api.csproj" />
+  <Project Path="CodeLab.WolverineSagaPattern.AppHost/CodeLab.WolverineSagaPattern.AppHost.csproj" />
+  <Project Path="CodeLab.WolverineSagaPattern.ServiceDefaults/CodeLab.WolverineSagaPattern.ServiceDefaults.csproj" />
+</Solution>

@@ -1,0 +1,20 @@
+<Project Sdk="Aspire.AppHost.Sdk/13.2.3">
+
+	<PropertyGroup>
+		<OutputType>Exe</OutputType>
+		<TargetFramework>net10.0</TargetFramework>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<Nullable>enable</Nullable>
+		<UserSecretsId>3ddb7383-ff9e-481e-be0b-4f6fb136a670</UserSecretsId>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<PackageReference Include="Aspire.Hosting.PostgreSQL" Version="13.2.3" />
+		<PackageReference Include="Aspire.Hosting.RabbitMQ" Version="13.2.3" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<ProjectReference Include="..\CodeLab.WolverineSagaPattern.Api\CodeLab.WolverineSagaPattern.Api.csproj" />
+	</ItemGroup>
+
+</Project>
